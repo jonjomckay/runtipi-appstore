@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "tubearchivist",
-      "image": "bbilly1/tubearchivist:v0.6.0",
+      "image": "bbilly1/tubearchivist:v0.6.1",
       "isMain": true,
       "internalPort": 8000,
       "user": "1000:1000",
@@ -57,7 +57,7 @@
     },
     {
       "name": "tubearchivist-es",
-      "image": "elasticsearch:8.19.0",
+      "image": "elasticsearch:9.6.0",
       "environment": [
         {
           "key": "xpack.security.enabled",
